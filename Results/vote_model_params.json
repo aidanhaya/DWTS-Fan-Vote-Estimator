@@ -1,0 +1,25 @@
+{
+  "config": {
+    "s0": 1,
+    "finale_week_cut": 9,
+    "floor_base": 4000000.0,
+    "floor_slope": 150000.0,
+    "cap_old": 14000000.0,
+    "cap_season_max": 32,
+    "lam_cap": 50.0,
+    "lam_season_total": 1e-14,
+    "lam_reg": 0.01,
+    "shock_seasons": [
+      33,
+      34
+    ]
+  },
+  "params": {
+    "alpha": -1.0550599756758123,
+    "beta_s": 0.0030352392562601836,
+    "beta_w": 0.0745479855843344,
+    "delta_late": 0.22928202368494677,
+    "gamma_33": 1.8093847878892775,
+    "gamma_34": 2.6884891195639096
+  }
+}
